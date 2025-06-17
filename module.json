@@ -1,0 +1,11 @@
+{
+    "name": "LoginWithToken",
+    "alias": "loginwithtoken",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LoginWithToken\\Providers\\LoginWithTokenServiceProvider"
+    ],
+    "files": []
+}

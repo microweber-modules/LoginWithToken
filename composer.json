@@ -1,0 +1,32 @@
+{
+    "name": "modules/loginwithtoken",
+    "description": "",
+    "type": "microweber-module",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "target-dir" : "LoginWithToken",
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\LoginWithToken\\": "",
+            "Modules\\LoginWithToken\\Database\\Factories\\": "database/factories/",
+            "Modules\\LoginWithToken\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\LoginWithToken\\Tests\\": "Tests/"
+        }
+    }
+}
