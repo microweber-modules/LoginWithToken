@@ -6,8 +6,8 @@ use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\Route;
 use MicroweberPackages\LaravelModules\Providers\BaseModuleServiceProvider;
-use MicroweberPackages\Filament\Facades\FilamentRegistry;
-use MicroweberPackages\Microweber\Facades\Microweber;
+use MicroweberPackages\FilamentRegistry\Facades\FilamentRegistry;
+use MicroweberPackages\ModuleRegistry\Facades\Microweber;
 
 
 class LoginWithTokenServiceProvider extends BaseModuleServiceProvider

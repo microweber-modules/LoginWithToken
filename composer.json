@@ -1,5 +1,5 @@
 {
-    "name": "modules/loginwithtoken",
+    "name": "microweber-modules/loginwithtoken",
     "description": "",
     "type": "microweber-module",
     "authors": [
@@ -11,7 +11,9 @@
     "target-dir" : "LoginWithToken",
     "extra": {
         "laravel": {
-            "providers": [],
+            "providers": [
+                "Modules\\LoginWithToken\\Providers\\LoginWithTokenServiceProvider"
+            ],
             "aliases": {
 
             }
